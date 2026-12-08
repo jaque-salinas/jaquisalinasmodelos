@@ -1,49 +1,78 @@
-
-:root{--bg:#0a0a14;--bg2:#0d0d1a;--card:#12122a;--teal:#00f0ff;--pink:#ff2d95;--purple:#a855f7;--lime:#b6ff00;--gold:#e8b64c;--text:#e8e8f0;--muted:#9a9ab0;--line:rgba(0,240,255,.25)}
+/* Jaqui Salinas Modelos — estilo pasarela, Paris Fashion Week, tonos pastel */
+:root{
+  --ivory:#fdfaf6; --cream:#fbf3ec; --blush:#f7d6de; --blush-soft:#fbe9ee;
+  --lavender:#e9e2f7; --mint:#dff2e6; --sky:#dbeafe; --peach:#ffe8d6;
+  --rose:#d98a9e; --rose-deep:#b76e79; --gold:#c9a96a; --ink:#2b2226;
+  --muted:#7a6a6e; --line:#e8d9d2; --white:#ffffff;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Share Tech Mono',ui-monospace,monospace;line-height:1.6}
-h1,h2,h3,.logo{font-family:'Orbitron',sans-serif;letter-spacing:.04em}
-a{color:var(--teal)}
-.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:rgba(10,10,20,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.logo{font-weight:900;font-size:1.05rem;color:#fff;text-decoration:none}
-.logo span{color:var(--pink)}
-.menu{display:flex;gap:16px;flex-wrap:wrap}
-.menu a{color:var(--text);text-decoration:none;font-size:.9rem}
-.menu a:hover{color:var(--teal)}
-.hero{padding:64px 22px 48px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(168,85,247,.28),transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(0,240,255,.18),transparent 55%),var(--bg2)}
-.kicker{color:var(--teal);font-size:.85rem;letter-spacing:.15em;margin-bottom:12px}
-.hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;text-shadow:0 0 24px rgba(0,240,255,.45)}
-.hero h1 .pink{color:var(--pink);text-shadow:0 0 24px rgba(255,45,149,.55)}
-.hero p.lead{max-width:640px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
-.hero-img{width:min(420px,88vw);border-radius:18px;border:2px solid var(--teal);box-shadow:0 0 32px rgba(0,240,255,.35);margin:28px auto 0;display:block;object-fit:cover;aspect-ratio:4/5}
-.avatar{width:180px;height:180px;object-fit:cover;border-radius:50%;border:3px solid var(--pink);box-shadow:0 0 32px rgba(255,45,149,.5);margin:24px auto 0;display:block}
-.terminal{max-width:640px;margin:28px auto 0;text-align:left;background:#05050c;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:.92rem}
-.terminal .prompt{color:var(--teal)}
-.terminal .out{color:#c9f7ff}
-.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-family:'Orbitron',sans-serif;font-weight:700;font-size:.92rem;border:2px solid var(--teal);color:#04121a;background:var(--teal)}
-.btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
-.btn.ghost{background:transparent;color:var(--teal)}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1200}
-section{padding:52px 22px;max-width:1020px;margin:0 auto}
-section h2{font-size:1.6rem;margin-bottom:8px}
-section h2::before{content:"// ";color:var(--pink)}
-section .sub{color:var(--muted);margin-bottom:24px;max-width:680px}
+body{background:var(--ivory);color:var(--ink);font-family:'Jost','Montserrat',system-ui,sans-serif;font-weight:300;line-height:1.7}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:.01em}
+a{color:var(--rose-deep)}
+img{max-width:100%}
+
+/* Nav — editorial, limpia */
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 26px;background:rgba(253,250,246,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.logo{font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;letter-spacing:.14em;text-transform:uppercase}
+.logo span{color:var(--rose-deep)}
+.menu{display:flex;gap:22px;flex-wrap:wrap}
+.menu a{color:var(--ink);text-decoration:none;font-size:.78rem;font-weight:400;text-transform:uppercase;letter-spacing:.18em}
+.menu a:hover{color:var(--rose-deep)}
+
+/* Hero — portada de revista */
+.hero{padding:70px 22px 56px;text-align:center;background:linear-gradient(180deg,var(--blush-soft) 0%,var(--ivory) 55%,var(--ivory) 100%)}
+.kicker{color:var(--rose-deep);font-size:.8rem;letter-spacing:.34em;margin-bottom:14px;text-transform:uppercase;font-weight:400}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.02;color:var(--ink)}
+.hero h1 .pink{color:var(--rose-deep);font-style:italic}
+.hero p.lead{max-width:620px;margin:18px auto 0;color:var(--muted);font-size:1.08rem}
+.hero-img{width:min(420px,88vw);border-radius:4px;border:1px solid var(--line);box-shadow:0 24px 48px rgba(183,110,121,.22);margin:30px auto 0;display:block;object-fit:cover;aspect-ratio:4/5}
+.hero-quote{max-width:620px;margin:22px auto 0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:1.25rem;color:var(--rose-deep)}
+.avatar{width:180px;height:180px;object-fit:cover;border-radius:50%;border:3px solid var(--blush);box-shadow:0 0 32px rgba(183,110,121,.3);margin:24px auto 0;display:block}
+
+/* Cinta pasarela Paris */
+.runway{max-width:680px;margin:30px auto 0;padding:14px 18px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink)}
+.runway b{color:var(--rose-deep);font-weight:500}
+.runway span{display:block;margin-top:6px;letter-spacing:.14em;text-transform:none;font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--muted)}
+.marquee{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;background:var(--cream);color:var(--rose-deep);font-size:.8rem;letter-spacing:.32em;text-transform:uppercase}
+.marquee span{display:inline-block;padding-left:100%;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ink);color:#fff;background:var(--ink)}
+.btn.pink{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+
+section{padding:56px 22px;max-width:1020px;margin:0 auto}
+section h2{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:8px;color:var(--ink)}
+section h2::before{content:"";display:block;width:52px;height:2px;background:var(--gold);margin-bottom:14px}
+section .sub{color:var(--muted);margin-bottom:26px;max-width:680px}
+#sobre-mi{background:linear-gradient(180deg,var(--ivory),var(--blush-soft))}
+#servicios{background:var(--ivory)}
+#galeria{background:linear-gradient(180deg,var(--ivory),var(--lavender))}
+#contacto{background:var(--cream);text-align:center}
+#contacto h2::before{margin:0 auto 14px}
+#contacto .sub{margin-left:auto;margin-right:auto}
+
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{color:var(--teal);font-size:1.05rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.card.pinkcard h3{color:var(--pink)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.gallery figure{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
-.gallery img{width:100%;height:320px;object-fit:cover;display:block}
-.gallery figcaption{padding:10px 12px;font-size:.85rem;color:var(--muted)}
-.badge{display:inline-block;padding:4px 10px;border:1px solid var(--pink);color:var(--pink);border-radius:999px;font-size:.78rem;margin-bottom:10px}
-.note{background:#1a0a14;border:1px solid rgba(255,45,149,.4);border-radius:12px;padding:18px;color:#ffd7ea}
-.note b{color:#fff}
-footer{padding:32px 22px;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.88rem}
-footer a{color:var(--teal)}
-.age{font-size:2.2rem;border:3px solid var(--pink);border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--pink);font-family:'Orbitron',sans-serif;font-weight:900}
-@media(max-width:600px){.hero{padding-top:44px}section{padding:38px 16px}}
-.hero-quote{max-width:640px;margin:18px auto 0;text-align:center;font-style:italic;font-size:1.05rem;color:var(--gold)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px 24px;box-shadow:0 10px 26px rgba(183,110,121,.10)}
+.card:nth-child(1){background:var(--blush-soft)}
+.card:nth-child(2){background:#f3eefb}
+.card:nth-child(3){background:#eef7f0}
+.card h3{color:var(--ink);font-size:1.3rem;margin-bottom:8px;font-style:italic}
+.card p{color:var(--muted);font-size:.96rem}
+.card.pinkcard h3{color:var(--rose-deep)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.gallery figure{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--white);box-shadow:0 12px 28px rgba(183,110,121,.12)}
+.gallery img{width:100%;height:340px;object-fit:cover;display:block}
+.gallery figcaption{padding:14px 14px 16px;font-family:'Playfair Display',serif;font-style:italic;font-size:.98rem;color:var(--ink);text-align:center}
+.gallery .look{display:block;font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:6px}
+.badge{display:inline-block;padding:5px 12px;border:1px solid var(--rose-deep);color:var(--rose-deep);border-radius:999px;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.note{background:var(--blush-soft);border:1px solid var(--blush);border-radius:6px;padding:18px;color:var(--ink)}
+.note b{color:var(--rose-deep)}
+footer{padding:36px 22px;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.88rem;background:var(--ivory)}
+footer a{color:var(--rose-deep)}
+.age{font-size:2.2rem;border:2px solid var(--rose-deep);border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--rose-deep);font-family:'Playfair Display',serif;font-weight:700}
+@media(max-width:600px){.hero{padding-top:48px}section{padding:40px 16px}.marquee span{animation-duration:18s}}
